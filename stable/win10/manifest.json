@@ -1,0 +1,9 @@
+{
+  "product": "ZlatopilAlert",
+  "version": "0.5.2",
+  "platform": "win10",
+  "packageUrl": "https://github.com/usznuas/zlatopil-alert-updates/releases/download/v0.5.2/ZlatopilAlert_Setup_Native_0.5.2_Win10_Update_Test_01_x86.exe",
+  "sha256": "E979D8C0F852D93321BD18E800CF251113529C71B47A31D06B6CCD7D9122561A",
+  "signature": "O1v8S3HMGqv/paeFHkoVpCOkbN2cVqscAk4bGXYGgUzrhXTG3DBKwXYUf9PJUpYR82YKt9apvCgoAW2H+FeFIkjZ9/eNkGoRFFpv8b8JuG5GXJHRZAQVPM54yCqASTiuROn+FjSkqZ84quMEUwuvY+N54LLPqyyzC12+BeMBrT1X0C/eFa0Mw5MlcmbEdWLnJ8XhYzPq/SDXSCI+V6gyjy4yGDZO2Z1pHyOmxW4a/pZ30GbD/NchuOBPOGZS1zjzOm9FPtmqNxaxaIn40dKCiYQsJ3la/daOv44KmuzXXnWV2+XRPfLISayGfrW+jVnx1fsYEU/yhzv6wkGekVX1UR4yIp0Vg8kPPhJkU7byBNBDfFrzKkHFxhqbzcmHiKWaZHSR/JIRNoCNr0VF+0FvdXhOGSAK9g0q/X6YI7Y++NYE4tcAp0RgC7jkdf4Z09pskiObx6eTk6vTMinw6b7BhQltFZlSDlz7mQgs58SZFKpBvjz8hv+jPwlHqmmMYSVV",
+  "releaseNotes": "Win10 update test 01. SHA256 verification, settings preservation and rollback."
+}
