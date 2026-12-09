@@ -1,0 +1,9 @@
+{
+    "product":  "ZlatopilAlert",
+    "version":  "0.5.3",
+    "platform":  "win7",
+    "packageUrl":  "https://github.com/usznuas/zlatopil-alert-updates/releases/download/v0.5.3-test01/ZlatopilAlert_Setup_Native_0.5.3_Win7_Combined_Test_01_x86.exe",
+    "sha256":  "B7F02F4F9C5E3358D434D17E4E29C3723E76A600B850BBB2377E6AE75F575DAD",
+    "signature":  "V3GgO4iBjzuNJnD9lNmWpvx3yKC48uUCUsOYCBCG0eBFMFt/Tu6hdPXXh5MgDuOCveCXZVxVjgrBV3xAMoTLSFIE+8W3qaDoe0B+Ron3umalOlinie+tupdz9l7X66DowNBUYj+onwMo10d5qPBr1AzRl9DO5vPFemN/k4UN4o3PH4THwnQzwfoFSldvE4j/BRdJwRz4kAXRkX4pVgHVpwfZZQQ5fdCLsxcdIs8LqzoPr3XS+ZYnnvbj40GESpv8zBn0gc0lUHnvQU6k6579pUgKTNhRrmhwIP5DXOIhBFYrXMVqmP5/U5ECQyDGtC45g0aqm7pLLcfKyfSRA5OgZsB5adqgV3KOsFSjruQdOBN/radal47FWFem2EBaacD44Hc4zLsbTkMgznHwxB5yOzaXoqYHydTWF+yVtYDlwGiRdVaUrfzKwQHyzlgpAKs2LUhlCeRrihDt7miSRvZ3sPBbbLo6qurtTnUKYydXxq6ZYRtjleddK9nOTAU7HxNt",
+    "releaseNotes":  "Win7 x86 update test 01."
+}
