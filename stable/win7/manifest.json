@@ -1,9 +1,9 @@
 {
     "product":  "ZlatopilAlert",
-    "version":  "0.5.3",
+    "version":  "0.5.4",
     "platform":  "win7",
-    "packageUrl":  "https://github.com/usznuas/zlatopil-alert-updates/releases/download/v0.5.3-test01/ZlatopilAlert_Setup_Native_0.5.3_Win7_Combined_Test_01_x86.exe",
-    "sha256":  "B7F02F4F9C5E3358D434D17E4E29C3723E76A600B850BBB2377E6AE75F575DAD",
-    "signature":  "V3GgO4iBjzuNJnD9lNmWpvx3yKC48uUCUsOYCBCG0eBFMFt/Tu6hdPXXh5MgDuOCveCXZVxVjgrBV3xAMoTLSFIE+8W3qaDoe0B+Ron3umalOlinie+tupdz9l7X66DowNBUYj+onwMo10d5qPBr1AzRl9DO5vPFemN/k4UN4o3PH4THwnQzwfoFSldvE4j/BRdJwRz4kAXRkX4pVgHVpwfZZQQ5fdCLsxcdIs8LqzoPr3XS+ZYnnvbj40GESpv8zBn0gc0lUHnvQU6k6579pUgKTNhRrmhwIP5DXOIhBFYrXMVqmP5/U5ECQyDGtC45g0aqm7pLLcfKyfSRA5OgZsB5adqgV3KOsFSjruQdOBN/radal47FWFem2EBaacD44Hc4zLsbTkMgznHwxB5yOzaXoqYHydTWF+yVtYDlwGiRdVaUrfzKwQHyzlgpAKs2LUhlCeRrihDt7miSRvZ3sPBbbLo6qurtTnUKYydXxq6ZYRtjleddK9nOTAU7HxNt",
-    "releaseNotes":  "Win7 x86 update test 01."
+    "packageUrl":  "https://github.com/usznuas/zlatopil-alert-updates/releases/download/v0.5.4/ZlatopilAlert_Setup_Native_0.5.4_Win7_Combined_Test_01_x86.exe",
+    "sha256":  "E3B27D378816FB25BD03AB8D540085D2A18E1A284B91B61955D6547444CBC41A",
+    "signature":  "cTSb3koxRw8TTCrQ7rT+oJqSWh7mZtH+5UTPkUjgrGG8yTPE0v4h/hNPv9dEib7LgdKDF0BWGEczZ7glIIMMhvZSndqZhBUVkOHscBoH5mOurOlDd3RVZLKkWbMFR6HO6YCrHZPuexnzKtIi3KCtNO48x8JMVQX+HDvVPIqSELgqY2zto288Ujek39ReJUqJJUi6sdQwgLXY1vXH57SmgzRuRhElNIorPWaPEqfemPL773li9VmCI4W6a+5u+xE0A3wslT7vTfiY7CnaPVi+j4q7F+g5S6MENtLNTvE6Y772UASPaLSX8/vyVCMEqIEwLKkBv20vANBfpdOWEkUvn8esNNijkVeCSt+PNIHu5F16vzeXEFKYGUQDxiJwSshwVLCGy6aFpbeBe+ng/dE+IahuDVgxFoWP8i+Wi49XZE3w13W8ATISZm8CuC6SMXLI2aJ4enVhJ2iI3zAin1XLxZrd3Y/sSGqOFhNF7jxs+X2wDdslQqoVMfnahXLEI1Jh",
+    "releaseNotes":  "Напоминания при длительной воздушной тревоге."
 }
